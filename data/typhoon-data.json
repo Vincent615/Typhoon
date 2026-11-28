@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-11-28T11:04:08.903Z",
+  "updatedAt": "2026-11-28T19:16:12.352Z",
   "updateIntervalHours": 3,
   "officialSync": {
-    "cwaCheckedAt": "2026-11-28T11:04:05.853Z",
+    "cwaCheckedAt": "2026-11-28T19:16:07.795Z",
     "cwaSourceMode": "中央氣象署公開颱風消息 (TY_NEWS-Data.js)",
     "cwaStatus": "active",
     "observedAt": "2026-11-11T06:00:00.000Z",
