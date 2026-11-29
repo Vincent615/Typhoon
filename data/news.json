@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "status": "empty",
-  "lastCheckedAt": "2026-11-29T11:12:43.440Z",
-  "lastSuccessfulAt": "2026-11-29T11:12:43.440Z",
+  "lastCheckedAt": "2026-11-29T19:40:39.953Z",
+  "lastSuccessfulAt": "2026-11-29T19:40:39.953Z",
   "windowDays": 7,
   "articles": [],
   "sources": [
@@ -12,8 +12,8 @@
       "url": "https://feeds.feedburner.com/rsscna/lifehealth",
       "siteUrl": "https://www.cna.com.tw/",
       "status": "empty",
-      "lastCheckedAt": "2026-11-29T11:12:43.440Z",
-      "lastSuccessfulAt": "2026-11-29T11:12:43.440Z",
+      "lastCheckedAt": "2026-11-29T19:40:39.953Z",
+      "lastSuccessfulAt": "2026-11-29T19:40:39.953Z",
       "articleCount": 0
     },
     {
@@ -22,8 +22,8 @@
       "url": "https://news.pts.org.tw/xml/newsfeed.xml",
       "siteUrl": "https://news.pts.org.tw/",
       "status": "empty",
-      "lastCheckedAt": "2026-11-29T11:12:43.440Z",
-      "lastSuccessfulAt": "2026-11-29T11:12:43.440Z",
+      "lastCheckedAt": "2026-11-29T19:40:39.953Z",
+      "lastSuccessfulAt": "2026-11-29T19:40:39.953Z",
       "articleCount": 0
     }
   ]
