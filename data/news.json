@@ -1,20 +1,31 @@
 {
   "schemaVersion": 1,
-  "status": "empty",
-  "lastCheckedAt": "2027-01-02T01:45:21.007Z",
-  "lastSuccessfulAt": "2027-01-02T01:45:21.007Z",
+  "status": "ok",
+  "lastCheckedAt": "2027-01-02T09:44:26.409Z",
+  "lastSuccessfulAt": "2027-01-02T09:44:26.409Z",
   "windowDays": 7,
-  "articles": [],
+  "articles": [
+    {
+      "id": "125a59e55cf2a53e5bac",
+      "title": "中國新疆MERS接觸者抗體陽性 疾管署評對台風險低",
+      "url": "https://www.cna.com.tw/news/ahel/202701020073.aspx",
+      "sourceId": "cna",
+      "sourceName": "中央通訊社",
+      "publishedAt": "2027-01-02T04:15:33.000Z",
+      "dateKind": "published",
+      "cached": false
+    }
+  ],
   "sources": [
     {
       "id": "cna",
       "name": "中央通訊社",
       "url": "https://feeds.feedburner.com/rsscna/lifehealth",
       "siteUrl": "https://www.cna.com.tw/",
-      "status": "empty",
-      "lastCheckedAt": "2027-01-02T01:45:21.007Z",
-      "lastSuccessfulAt": "2027-01-02T01:45:21.007Z",
-      "articleCount": 0
+      "status": "ok",
+      "lastCheckedAt": "2027-01-02T09:44:26.409Z",
+      "lastSuccessfulAt": "2027-01-02T09:44:26.409Z",
+      "articleCount": 1
     },
     {
       "id": "pts",
@@ -22,8 +33,8 @@
       "url": "https://news.pts.org.tw/xml/newsfeed.xml",
       "siteUrl": "https://news.pts.org.tw/",
       "status": "empty",
-      "lastCheckedAt": "2027-01-02T01:45:21.007Z",
-      "lastSuccessfulAt": "2027-01-02T01:45:21.007Z",
+      "lastCheckedAt": "2027-01-02T09:44:26.409Z",
+      "lastSuccessfulAt": "2027-01-02T09:44:26.409Z",
       "articleCount": 0
     }
   ]
